@@ -1,3 +1,8 @@
 # Calculatrice Simple en Langage C 
 Mini-projet TP Git 
-Membres: Faten, Mariem 1, Mariem 2, Hajer (●'◡'●)
+Membres:(SI/B2)
+Faten Jawedi
+Mariem Dridi
+Mariem Romdhan
+Hajer Hathroubi 
+(●'◡'●)
