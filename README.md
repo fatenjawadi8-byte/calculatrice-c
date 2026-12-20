@@ -6,4 +6,4 @@ Mariem Dridi
 Mariem Romdhan
 Hajer Hathroubi 
 (●'◡'●)
-![Project image](https://i.pinimg.com/1200x/9c/1b/d5/9c1bd5b06d4e186c0ca0c3770089786c.jpg)
+<img src="https://i.pinimg.com/1200x/9c/1b/d5/9c1bd5b06d4e186c0ca0c3770089786c.jpg" width="400">
